@@ -1,0 +1,27 @@
+# Image files (user should add their own image)
+image.jpg
+*.png
+*.jpeg
+*.gif
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Node modules (if using npm packages in future)
+node_modules/
+
+# Build files
+dist/
+build/
+
